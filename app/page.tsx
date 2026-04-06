@@ -4,7 +4,7 @@ import { InteractiveSimulationSection } from "@/components/InteractiveSimulation
 import { Navbar } from "@/components/Navbar";
 import { ScreenshotStrip } from "@/components/ScreenshotStrip";
 import { WaitlistCTA } from "@/components/WaitlistCTA";
-
+import { Analytics } from "@vercel/analytics/next"
 export default function Home() {
   return (
     <>
@@ -16,6 +16,7 @@ export default function Home() {
         <InteractiveSimulationSection />
         <WaitlistCTA />
       </main>
+      <Analytics />
     </>
   );
 }
